@@ -3,3 +3,4 @@
 - 2023-10-07: add .env.example
 - 2023-10-07: add opensea metadata fields
 - 2023-10-07: fix nonce handling in mint
+- 2023-10-08: add events for tracking

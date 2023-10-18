@@ -5,3 +5,4 @@
 - 2023-10-07: fix nonce handling in mint
 - 2023-10-08: add events for tracking
 - 2023-10-17: add pinata upload helper
+- 2023-10-18: fix royalty calculation

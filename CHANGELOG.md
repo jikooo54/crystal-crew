@@ -7,3 +7,4 @@
 - 2023-10-17: add pinata upload helper
 - 2023-10-18: fix royalty calculation
 - 2023-10-19: optimize tokenURI loop
+- 2023-10-19: bump dependency versions

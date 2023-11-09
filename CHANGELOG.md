@@ -9,3 +9,4 @@
 - 2023-10-19: optimize tokenURI loop
 - 2023-10-19: bump dependency versions
 - 2023-10-21: update license headers
+- 2023-11-09: update README with setup instructions

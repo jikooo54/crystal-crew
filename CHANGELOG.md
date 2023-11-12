@@ -13,3 +13,4 @@
 - 2023-11-10: update README with setup instructions
 - 2023-11-11: clean up unused imports
 - 2023-11-12: clean up unused imports
+- 2023-11-12: add metadata generation script

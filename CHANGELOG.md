@@ -17,3 +17,4 @@
 - 2023-11-15: add whitelist merkle verification
 - 2023-11-15: update README with setup instructions
 - 2023-11-16: add security notes
+- 2023-11-18: add events for tracking

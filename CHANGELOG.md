@@ -19,3 +19,4 @@
 - 2023-11-16: add security notes
 - 2023-11-18: add events for tracking
 - 2023-11-20: document deployment steps
+- 2023-11-20: update license headers

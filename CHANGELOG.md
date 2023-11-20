@@ -20,3 +20,4 @@
 - 2023-11-18: add events for tracking
 - 2023-11-20: document deployment steps
 - 2023-11-20: update license headers
+- 2023-11-20: improve error handling in deploy script

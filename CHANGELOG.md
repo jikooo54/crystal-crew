@@ -22,3 +22,4 @@
 - 2023-11-20: update license headers
 - 2023-11-20: improve error handling in deploy script
 - 2023-11-21: update contract compiler
+- 2023-11-24: add pinata upload helper

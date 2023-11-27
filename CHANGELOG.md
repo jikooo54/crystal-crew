@@ -25,3 +25,4 @@
 - 2023-11-24: add pinata upload helper
 - 2023-11-24: document deployment steps
 - 2023-11-25: refactor contract for gas efficiency
+- 2023-11-27: refactor contract for gas efficiency

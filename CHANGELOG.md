@@ -27,3 +27,4 @@
 - 2023-11-25: refactor contract for gas efficiency
 - 2023-11-27: refactor contract for gas efficiency
 - 2023-11-27: fix mint logic edge case
+- 2023-12-03: fix royalty calculation

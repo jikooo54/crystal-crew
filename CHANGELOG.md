@@ -30,3 +30,4 @@
 - 2023-12-03: fix royalty calculation
 - 2023-12-06: add events for tracking
 - 2023-12-06: clean up unused imports
+- 2023-12-08: update license headers

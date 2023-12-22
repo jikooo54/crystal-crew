@@ -33,3 +33,4 @@
 - 2023-12-08: update license headers
 - 2023-12-18: add batch mint support
 - 2023-12-18: add whitelist merkle verification
+- 2023-12-22: add frontend skeleton

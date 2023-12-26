@@ -35,3 +35,4 @@
 - 2023-12-18: add whitelist merkle verification
 - 2023-12-22: add frontend skeleton
 - 2023-12-22: style landing page
+- 2023-12-26: add pinata upload helper

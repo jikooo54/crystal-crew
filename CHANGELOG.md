@@ -38,3 +38,4 @@
 - 2023-12-26: add pinata upload helper
 - 2023-12-27: add events for tracking
 - 2023-12-27: update contract compiler
+- 2023-12-27: update license headers

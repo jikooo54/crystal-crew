@@ -36,3 +36,4 @@
 - 2023-12-22: add frontend skeleton
 - 2023-12-22: style landing page
 - 2023-12-26: add pinata upload helper
+- 2023-12-27: add events for tracking

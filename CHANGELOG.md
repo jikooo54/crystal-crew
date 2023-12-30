@@ -40,3 +40,4 @@
 - 2023-12-27: update contract compiler
 - 2023-12-27: update license headers
 - 2023-12-30: fix mint logic edge case
+- 2023-12-30: add frontend skeleton

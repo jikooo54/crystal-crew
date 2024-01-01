@@ -43,3 +43,4 @@
 - 2023-12-30: add frontend skeleton
 - 2023-12-31: bump dependency versions
 - 2023-12-31: update license headers
+- 2024-01-01: add security notes

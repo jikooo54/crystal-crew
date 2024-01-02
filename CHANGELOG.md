@@ -46,3 +46,4 @@
 - 2024-01-01: add security notes
 - 2024-01-01: add initial project scaffold
 - 2024-01-02: add security notes
+- 2024-01-02: add metadata generation script

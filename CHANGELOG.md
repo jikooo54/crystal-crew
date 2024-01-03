@@ -48,3 +48,4 @@
 - 2024-01-02: add security notes
 - 2024-01-02: add metadata generation script
 - 2024-01-02: add CI workflow
+- 2024-01-03: tweak gas limits in config

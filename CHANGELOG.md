@@ -54,3 +54,4 @@
 - 2024-01-05: add initial project scaffold
 - 2024-01-11: wire up wallet connect
 - 2024-01-11: add collection config
+- 2024-01-11: clean up unused imports

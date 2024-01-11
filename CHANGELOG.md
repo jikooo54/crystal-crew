@@ -52,3 +52,4 @@
 - 2024-01-05: document deployment steps
 - 2024-01-05: document deployment steps
 - 2024-01-05: add initial project scaffold
+- 2024-01-11: wire up wallet connect

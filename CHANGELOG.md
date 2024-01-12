@@ -56,3 +56,4 @@
 - 2024-01-11: add collection config
 - 2024-01-11: clean up unused imports
 - 2024-01-12: add CI workflow
+- 2024-01-12: add events for tracking

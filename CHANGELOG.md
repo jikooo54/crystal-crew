@@ -57,3 +57,4 @@
 - 2024-01-11: clean up unused imports
 - 2024-01-12: add CI workflow
 - 2024-01-12: add events for tracking
+- 2024-01-14: add frontend skeleton

@@ -59,3 +59,4 @@
 - 2024-01-12: add events for tracking
 - 2024-01-14: add frontend skeleton
 - 2024-01-14: update license headers
+- 2024-01-23: document deployment steps
